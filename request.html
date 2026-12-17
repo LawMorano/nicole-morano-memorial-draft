@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FCF9F5">
+  <meta name="robots" content="noindex">
+  <title>Request Contribution Instructions | Nicole Danielle Morano Memorial Fund</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="request.css">
+  <script src="site-config.js" defer></script>
+  <script src="request.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="index.html">In loving memory <span>Nicole Danielle Morano</span></a>
+    <nav aria-label="Main navigation"><a href="index.html#contribute">Back to contributions</a></nav>
+  </header>
+  <main id="main" class="request-page section narrow">
+    <p class="eyebrow">With love, for Caleb</p>
+    <h1>Request <em>instructions.</em></h1>
+    <p class="request-intro">Leave your email address and phone number to request contribution instructions from our Raymond James representative.</p>
+    <form id="instruction-form" class="request-form">
+      <label for="transfer-method">Contribution method</label>
+      <select id="transfer-method" name="transfer_method" required>
+        <option value="">Choose a method</option>
+        <option value="ACH Bank Transfer">ACH Bank Transfer</option>
+        <option value="Wire Transfer">Wire Transfer</option>
+      </select>
+      <label for="requester-email">Email address</label>
+      <input id="requester-email" name="requester_email" type="email" autocomplete="email" maxlength="254" required>
+      <label for="requester-phone">Phone number</label>
+      <input id="requester-phone" name="requester_phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" aria-describedby="phone-help" required>
+      <p id="phone-help" class="field-help">Include your country or area code.</p>
+      <div class="form-trap" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+      <p class="request-privacy">When you click Request Instructions, your email address, phone number and selected method will be sent through EmailJS to the fund’s designated contact so they can follow up. No payment or banking information is collected here.</p>
+      <button class="button" id="request-submit" type="submit" disabled>Request Instructions</button>
+      <p id="request-status" class="request-status" role="status" aria-live="polite">Checking request availability…</p>
+      <noscript><p>Please enable JavaScript to send an instruction request.</p></noscript>
+    </form>
+    <a class="request-back" href="index.html#contribute">← View all ways to contribute</a>
+  </main>
+  <dialog id="request-success" class="success-dialog" aria-labelledby="success-title" aria-describedby="success-message">
+    <span class="success-heart" aria-hidden="true">♡</span>
+    <h2 id="success-title">Thank you!</h2>
+    <p id="success-message">Your request has been sent.</p>
+    <p class="success-detail">The fund’s designated contact will follow up with contribution instructions.</p>
+    <a class="success-home" href="index.html" autofocus>Back to the home page</a>
+    <form method="dialog"><button class="success-close" aria-label="Close confirmation">Close</button></form>
+  </dialog>
+  <footer class="site-footer"><p>Nicole Danielle Morano Memorial Fund</p><p class="footer-note">Honoring her life. Supporting Caleb’s future.</p></footer>
+</body>
+</html>
