@@ -391,19 +391,6 @@ figcaption {
   background:white
 }
 
-.featured {
-  background:var(--white);
-  border-color:var(--line)
-}
-
-.card-number {
-  font-size:.67rem;
-  letter-spacing:.15em;
-  text-transform:uppercase;
-  color:var(--muted);
-  margin-bottom:18px
-}
-
 .contribution-card h3 {
   margin-bottom:14px
 }
