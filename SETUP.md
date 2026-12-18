@@ -2,7 +2,7 @@
 
 ## Current setup
 
-The ACH and wire buttons open `request.html` with the matching method selected. Visitors enter their email address and phone number, then click **Request Instructions**. The site sends the fixed EmailJS template to its dashboard-configured recipient. No recipient address is accepted from the form.
+The direct contribution button opens `request.html`. Visitors choose a method, enter their email address, then click **Request Instructions**. The site sends the fixed EmailJS template to its dashboard-configured recipient. No recipient address is accepted from the form.
 
 The EmailJS template **Memorial Fund — Instruction Request** (`template_memorial`) has been saved in the account. Its **To Email** was updated to `nicolemoranomemorial@gmail.com`. **Reply To** is `{{requester_email}}`. The public key is configured in `site-config.js`; no private key is needed or included.
 
@@ -10,11 +10,11 @@ The Gmail sending service `service_h3ztzq3` is connected and `emailjs.enabled` i
 
 ## Testing and launch
 
-1. Serve the site through HTTP/HTTPS and submit a request to the current test inbox to verify the deployed browser flow. Verify email, phone, method and Reply-To. An API acceptance does not prove inbox delivery.
-2. Before public launch, change the template's fixed **To Email** to the confirmed Raymond James representative address, then verify delivery with an agreed test.
+1. Submit a request from the live site to verify the deployed browser flow. Verify email, method and Reply-To. An API acceptance does not prove inbox delivery.
+2. Confirm delivery to `nicolemoranomemorial@gmail.com` with an agreed test.
 3. To temporarily disable requests, set `emailjs.enabled` to `false` in `site-config.js`.
 
-The form uses the [official EmailJS send endpoint](https://www.emailjs.com/docs/rest-api/send/) with the service ID, template ID, public key and three template variables. It includes validation, a hidden spam field, duplicate-submit prevention during submission, a 20-second timeout, and retry/error states. These browser controls are usability measures, not server-enforced abuse prevention. Configure EmailJS domain restrictions for the final domain and consider its supported CAPTCHA protection before opening the public form.
+The form uses the [official EmailJS send endpoint](https://www.emailjs.com/docs/rest-api/send/) with the service ID, template ID, public key and two template variables. It includes validation, a hidden spam field, duplicate-submit prevention during submission, a 20-second timeout, and retry/error states. These browser controls are usability measures, not server-enforced abuse prevention. Configure EmailJS domain restrictions for the final domain and consider its supported CAPTCHA protection before opening the public form.
 
 ## Email template backup
 
@@ -24,12 +24,12 @@ The form uses the [official EmailJS send endpoint](https://www.emailjs.com/docs/
 | --- | --- |
 | Template ID | `template_memorial` |
 | Subject | `Memorial Fund — {{transfer_method}} Instructions Request` |
-| To Email | Your test inbox now; fixed representative address before launch |
+| To Email | `nicolemoranomemorial@gmail.com` |
 | From Name | `Nicole Morano Memorial Fund` |
 | From Email | Use Default Email Address |
 | Reply To | `{{requester_email}}` |
 
-Body variables: `transfer_method`, `requester_email`, `requester_phone`. Leave automatic replies, CC and BCC unset unless intentionally needed. The preset message asks the recipient to follow up with approved instructions; it does not automatically send banking information to visitors.
+Body variables: `transfer_method`, `requester_email`. Leave automatic replies, CC and BCC unset unless intentionally needed. The preset message asks the recipient to follow up with approved instructions; it does not automatically send banking information to visitors.
 
 ## Other values needed later
 

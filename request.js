@@ -4,7 +4,6 @@
   const form = document.getElementById("instruction-form");
   const method = document.getElementById("transfer-method");
   const email = document.getElementById("requester-email");
-  const phone = document.getElementById("requester-phone");
   const button = document.getElementById("request-submit");
   const status = document.getElementById("request-status");
   const methods = { ach: "ACH Bank Transfer", wire: "Wire Transfer", check: "Mail a Check" };
@@ -15,15 +14,11 @@
   status.textContent = ready ? "" : "Online instruction requests are not available yet. Please check back soon.";
   let submitting = false;
   let sent = false;
-  phone.addEventListener("input", () => phone.setCustomValidity(""));
   form.addEventListener("submit", async event => {
     event.preventDefault();
     if (!ready || submitting || sent) return;
     if (document.getElementById("website").value) return;
     email.value = email.value.trim();
-    phone.value = phone.value.trim();
-    const digits = phone.value.replace(/\D/g, "");
-    phone.setCustomValidity(/^[+\d\s().-]+$/.test(phone.value) && digits.length >= 7 && digits.length <= 15 ? "" : "Enter a phone number with 7–15 digits, including your country or area code.");
     if (!form.reportValidity() || !Object.values(methods).includes(method.value)) return;
     submitting = true;
     button.disabled = true;
@@ -43,8 +38,7 @@
           user_id: config.publicKey,
           template_params: {
             transfer_method: method.value,
-            requester_email: email.value,
-            requester_phone: phone.value
+            requester_email: email.value
           }
         })
       });

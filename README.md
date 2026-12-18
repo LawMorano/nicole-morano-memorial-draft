@@ -10,7 +10,7 @@ Open `index.html` in a browser to preview locally. All styles and scripts are lo
 - `styles.css`: colors, typography, spacing, cards and responsive layouts.
 - `site-config.js`: contribution URLs, contact email, approved check payee and EmailJS public configuration.
 - `script.js`: activates configured links and approved check instructions.
-- `request.html`, `request.css`, `request.js`: email/phone request form and EmailJS delivery.
+- `request.html`, `request.css`, `request.js`: email request form and EmailJS delivery.
 - `emailjs-template.html`: backup of the preset email body saved in EmailJS.
 - `SETUP.md`: outstanding links and EmailJS activation instructions.
 

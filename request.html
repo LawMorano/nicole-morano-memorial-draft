@@ -21,7 +21,7 @@
   <main id="main" class="request-page section narrow">
     <p class="eyebrow">With love, for Caleb</p>
     <h1>Request <em>instructions.</em></h1>
-    <p class="request-intro">Leave your email address and phone number to request direct contribution instructions.</p>
+    <p class="request-intro">Leave your email address to request direct contribution instructions.</p>
     <form id="instruction-form" class="request-form">
       <label for="transfer-method">Contribution method</label>
       <select id="transfer-method" name="transfer_method" required>
@@ -32,9 +32,6 @@
       </select>
       <label for="requester-email">Email address</label>
       <input id="requester-email" name="requester_email" type="email" autocomplete="email" maxlength="254" required>
-      <label for="requester-phone">Phone number</label>
-      <input id="requester-phone" name="requester_phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" aria-describedby="phone-help" required>
-      <p id="phone-help" class="field-help">Include your country or area code.</p>
       <div class="form-trap" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
       <button class="button" id="request-submit" type="submit" disabled>Request Instructions</button>
       <p id="request-status" class="request-status" role="status" aria-live="polite">Checking request availability…</p>

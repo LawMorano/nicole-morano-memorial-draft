@@ -6,7 +6,6 @@
 .request-form label:first-child { margin-top: 0; }
 .request-form input, .request-form select { width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid #B8A79F; border-radius: 4px; background: white; color: var(--charcoal); font: inherit; }
 .request-form input:focus-visible, .request-form select:focus-visible, .request-form button:focus-visible { outline: 3px solid var(--button); outline-offset: 3px; }
-.request-form .field-help { margin: 5px 0 0; color: var(--muted); font-size: .78rem; }
 .request-form button { font-family: inherit; cursor: pointer; width: 100%; }
 .request-form button:disabled { cursor: default; background: #E9E1DC; color: #65534D; border-color: #D6C8BF; }
 .request-status { margin-top: 18px; font-size: .9rem; }
