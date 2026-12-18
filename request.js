@@ -7,7 +7,7 @@
   const phone = document.getElementById("requester-phone");
   const button = document.getElementById("request-submit");
   const status = document.getElementById("request-status");
-  const methods = { ach: "ACH Bank Transfer", wire: "Wire Transfer" };
+  const methods = { ach: "ACH Bank Transfer", wire: "Wire Transfer", check: "Mail a Check" };
   const selected = new URLSearchParams(window.location.search).get("method");
   method.value = Object.hasOwn(methods, selected) ? methods[selected] : "";
   const ready = config.enabled === true && [config.publicKey, config.serviceId, config.templateId].every(value => typeof value === "string" && value.trim());

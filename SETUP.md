@@ -4,7 +4,7 @@
 
 The ACH and wire buttons open `request.html` with the matching method selected. Visitors enter their email address and phone number, then click **Request Instructions**. The site sends the fixed EmailJS template to its dashboard-configured recipient. No recipient address is accepted from the form.
 
-The EmailJS template **Memorial Fund — Instruction Request** (`template_memorial`) has been saved in the account. Its **To Email** is currently `lawgm4@gmail.com` for testing. **Reply To** is `{{requester_email}}`. The public key is configured in `site-config.js`; no private key is needed or included.
+The EmailJS template **Memorial Fund — Instruction Request** (`template_memorial`) has been saved in the account. Its **To Email** was updated to `nicolemoranomemorial@gmail.com`. **Reply To** is `{{requester_email}}`. The public key is configured in `site-config.js`; no private key is needed or included.
 
 The Gmail sending service `service_h3ztzq3` is connected and `emailjs.enabled` is `true`. On December 17, 2026, a dashboard test using this service and template returned **200 OK**. The test was addressed to the owner's inbox, marked **ACH Bank Transfer — TEST ONLY**, and used a clearly labeled fictional phone number. Gmail also confirmed the test message is in the recipient’s inbox. The deployed website browser flow still needs a launch check.
 

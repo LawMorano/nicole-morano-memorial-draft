@@ -1,4 +1,4 @@
-# Nicole Danielle Morano Memorial Fund
+# Nicole Morano Memorial Fund: For Caleb's Future
 
 A memorial website and a dedicated instruction-request page built with HTML, CSS and JavaScript. No build step, database or payment collection is required. Instruction requests send a preset email through EmailJS.
 
@@ -6,7 +6,7 @@ A memorial website and a dedicated instruction-request page built with HTML, CSS
 
 Open `index.html` in a browser to preview locally. All styles and scripts are local; no font downloads are required.
 
-- `index.html`: memorial text, sections, photo placeholders and sharing metadata.
+- `index.html`: memorial text, sections, photographs and sharing metadata.
 - `styles.css`: colors, typography, spacing, cards and responsive layouts.
 - `site-config.js`: contribution URLs, contact email, approved check payee and EmailJS public configuration.
 - `script.js`: activates configured links and approved check instructions.
@@ -34,7 +34,7 @@ This static site is ready for GitHub Pages; `.nojekyll` lets Pages serve the fil
 
 The local folder does not yet have a GitHub remote. The repository connection and live draft URL still need to be completed after GitHub sign-in.
 
-The site is prepared locally, not published. For a static host, upload the directory containing `index.html`; no build command is needed. For Cloudflare Pages, connect the family-owned repository and use its plain static HTML configuration. Use the directory containing `index.html` as the output directory. Connect the chosen domain using the host's domain setup and verify HTTPS before sharing it.
+For a static host, upload the directory containing `index.html`; no build command is needed. For Cloudflare Pages, connect the family-owned repository and use its plain static HTML configuration. Use the directory containing `index.html` as the output directory. Connect the chosen domain using the host's domain setup and verify HTTPS before sharing it.
 
 Before launch: populate the links, confirm check details, replace photo placeholders, and add absolute `og:url` and `og:image` metadata in `index.html` (plus descriptive `og:image:alt`). Use an approximately 1200 × 630 social preview image. Generate the memorial-card QR code only after the permanent domain resolves; test the printed code with a phone.
 
